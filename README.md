@@ -1,2 +1,21 @@
 # Inventory-Billing-System-C
-Developed a robust inventory billing system using c program to streamline project management and billing operations.the application enables efficient storage and project details,automated item wise calculation,and accurate bill generation implemented using structures,arrays,and modular logic to ensure reliability, scalability user friendly opertion
+
+## Description
+Developed a robust Inventory Billing System using C programming to streamline product management and billing operations. The application enables efficient storage of product details, automated item-wise calculations, and accurate bill generation. Implemented using structures, arrays, and modular logic to ensure reliability, scalability, and user-friendly operation.
+
+## Features
+- Product Management
+- Bill Generation
+- Automatic Total Calculation
+- Inventory Tracking
+- Console-Based Interface
+
+## Technologies Used
+- C Programming
+- Structures
+- Arrays
+
+## Developer
+Tarun C H
+Information Science Engineering Student
+GitHub: @TarunCH-builds
